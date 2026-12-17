@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HOTWHEELS
 
 Base de datos desarrollada en PostgreSQL para administrar las operaciones de un concesionario de vehículos.
@@ -30,3 +31,7 @@ Ejecutar los archivos en el siguiente orden:
 2. `DML.sql`: insertar los datos de prueba.
 3. `DQL.sql`: ejecutar las consultas.
 
+=======
+# Postgresql_exam
+Exam
+>>>>>>> 27670dcd780ee49c68dbb7943d4fa57b99e7ea31
